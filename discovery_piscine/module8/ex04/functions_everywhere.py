@@ -7,9 +7,9 @@ if len(sys.argv) == 1:
     sys.exit()
 
 def shrink(param):
-    print(param[:9])
+    print(param[:8])
 
-def enlarg():
+def enlarge(param):
     print(param.ljust(8,"z"))
     
 
@@ -17,4 +17,6 @@ for i in sys.argv[1::]:
     if len(i) == 8:
         print(i)
     elif len(i) > 8:
-        print()
+        shrink(i)
+    else:
+        enlarge(i)
